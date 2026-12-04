@@ -1,0 +1,12 @@
+# Tested with CPython 3.12.14.
+torch==2.13.0
+torchvision==0.28.0
+timm==0.6.13
+spikingjelly==0.0.0.0.14
+numpy==2.3.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+nibabel==5.4.2
+numba==0.65.0
+PyWavelets==1.8.0

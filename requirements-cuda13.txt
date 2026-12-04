@@ -1,0 +1,2 @@
+# Optional backend for GPU Wiener deconvolution on CUDA 13.
+cupy-cuda13x==14.2.0
