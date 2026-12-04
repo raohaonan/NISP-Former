@@ -4,9 +4,7 @@ from spikingjelly.clock_driven import neuron, surrogate
 
 __all__ = ['VoxelDynamicLIF', 'DynamicTauLIFNode']
 
-# ==========================================
-# 1. 核心改进：事件感知的 LIF 神经元
-# ==========================================
+
 class VoxelDynamicLIF(neuron.LIFNode):
 
     def __init__(self, tau=2.0, detach_reset=True, cupy_fp32_inference=True,
@@ -78,7 +76,7 @@ class DynamicTauLIFNode(neuron.LIFNode):
         return super().forward(x)
 
     def reset(self):
-        # 重置父类 LIF 状态 (v, spike)
+
         super().reset()
-        # 重置差分记录
+
         self.last_x = None
